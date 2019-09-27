@@ -1,7 +1,7 @@
 **Pass Advanced Financial Reporting Exam in One Attempt with these CIMA F2 Exam Questions**
 
 CIMA is one of the most top-rated certification provider globally. And if you are an IT Professionals looking to polish your skills, Advanced Financial Reporting CIMA F2 Exam might just be the boost you need. CIMA Management is worldwide known and is one of the most demanded credentials in the IT Industry. Acquiring this will definitely give that push to your career, you have been missing all these years. 
-While you reach for the skies, we will lend you a helping hand. Prepacademia’s CIMA F2 Questions Answers are the finest resource leading you to your success! 
+While you reach for the skies, we will lend you a helping hand. Prepacademia’s [CIMA F2 Questions Answers](https://www.prepacademia.com/f2-exam-questions.html) are the finest resource leading you to your success! 
 
 
 **How to Prepare For Your CIMA F2 Exam to Get Good Result?**
